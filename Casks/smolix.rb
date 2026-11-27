@@ -1,6 +1,6 @@
 cask "smolix" do
-  version "1.1.0"
-  sha256 "ca4faeeedc9188d6f38775ce8bd0643696c5631d4b739a99ecdef76993ad5f45"
+  version "1.2.0"
+  sha256 "9480fce54adf0b3fb79debf8c0867d138aa406a15f22d51cf5acd0bf1a833797"
 
   url "https://github.com/eosvn/smolix/releases/download/v#{version}/Smolix-#{version}.dmg"
   name "Smolix"
